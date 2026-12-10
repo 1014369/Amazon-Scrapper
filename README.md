@@ -10,7 +10,7 @@ To set up the project locally, follow these steps:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/PWskills-DataScienceTeam/myntra-review-scrapper.git
+   https://github.com/1014369/Amazon-Scrapper
    cd myntra-review-scraper
    ```
 
@@ -56,4 +56,4 @@ The project utilizes MongoDB as the backend database for storing scraped data. T
 
 Feel free to explore the codebase and customize the scraper to suit your specific requirements. If you encounter any issues or have suggestions for improvement, please open an issue on the GitHub repository.
 
-Happy scraping! 🕵️‍♂️🚀
+Happy scraping! 
